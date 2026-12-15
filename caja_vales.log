@@ -1,0 +1,10 @@
+2026-12-10 11:38:55,198 - INFO - Tabla creada: GarciaCajaVales_Usuarios
+2026-12-10 11:38:55,200 - INFO - Tabla creada: GarciaCajaVales_Mecanicos
+2026-12-10 11:38:55,205 - INFO - Tabla creada: GarciaCajaVales_Vales
+2026-12-10 11:38:55,208 - INFO - Tabla creada: GarciaCajaVales_Movimientos
+2026-12-10 11:38:55,210 - INFO - Tabla creada: GarciaCajaVales_Bitacora
+2026-12-10 11:39:40,962 - ERROR - Error de base de datos: ('23000', "[23000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]Cannot insert the value NULL into column 'IdUsuario', table 'Icom.dbo.GarciaCajaVales_Vales'; column does not allow nulls. INSERT fails. (515) (SQLExecDirectW); [23000] [Microsoft][ODBC Driver 18 for SQL Server][SQL Server]The statement has been terminated. (3621)")
+2026-12-10 11:49:17,519 - INFO - Columna agregada: GarciaCajaVales_Vales.TicketEntregado
+2026-12-10 11:49:17,520 - INFO - Columna agregada: GarciaCajaVales_Vales.MontoGastado
+2026-12-10 11:49:17,521 - INFO - Columna agregada: GarciaCajaVales_Vales.CambioDevuelto
+2026-12-10 11:49:17,522 - INFO - Columna agregada: GarciaCajaVales_Vales.FechaComprobacion
